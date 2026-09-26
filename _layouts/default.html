@@ -233,7 +233,8 @@
   <h2>Over mij</h2>
   <div class="over-mij-content">
     <div>
-      <p>Hi, ik ben Norbert. Ik help leerlingen uit het basis- en voortgezet onderwijs om rekenen en wiskunde te begrijpen door samen helderheid en vertrouwen op te bouwen.</p>
+      <p>Hoi, ik ben Norbert. Ik help leerlingen uit het basis- en voortgezet onderwijs om rekenen en wiskunde te begrijpen door samen helderheid en vertrouwen op te bouwen.</p>
+	  <p>Momenteel volg ik aan de Technische Universiteit Eindhoven de opleiding Bruggroep STEM-docent, waarmee ik me voorbereid op een carrière als wiskundedocent in het voortgezet onderwijs.</p>
       <p>Van oorsprong ben ik ingenieur en jarenlang heb ik gewerkt aan complexe technische systemen, waar precisie, logisch denken en zorgvuldigheid essentieel zijn. Die manier van denken neem ik mee in mijn bijlessen, ingewikkelde problemen terugbrengen tot iets dat overzichtelijk en begrijpelijk wordt.</p>
 	  <p>Wat mij onderscheidt, is rust en aandacht. Ik neem de tijd om te begrijpen waar een leerling vastloopt. Dat kan inhoudelijk zijn, maar vaak ook in onzekerheid, tempo of eerdere negatieve ervaringen met het vak. Ik geloof niet in labels of snelle conclusies. Elk kind leert anders, en daar stem ik mijn begeleiding op af.</p>
 	  <p>Mijnwiskundeles is ontstaan vanuit de overtuiging dat goede begeleiding begint bij serieus kijken, luisteren en uitleggen, zonder druk, maar met duidelijke structuur en heldere stappen.</p>
@@ -241,7 +242,7 @@
 		<h3>Achtergrond</h3>
 		<ul>
 			<li>Ingenieursopleiding Systeem- en Computertechniek</li>
-			<li>Master Besturingssystemen</li>
+			<li>Master Engineering Systems - specialisatie Control Systems</li>
 			<li>Ruim 14,5 jaar ervaring als embedded software engineer</li>
 			<li>12,5 jaar werkzaam geweest bij DAF Trucks (Eindhoven)</li>
 		</ul>
@@ -338,8 +339,8 @@
 <section>
   <h2>Voor wie?</h2>
   <ul>
-    <li>Basisschool: groep 5 t/m 8.</li>
-    <li>Voortgezet onderwijs: vmbo, havo en vwo (incl. gymnasium).</li>
+    <li>Basisschool: groep 6 t/m 8.</li>
+    <li>Voortgezet onderwijs: vmbo, havo en vwo.</li>
     <li>Wiskunde A, B, C en D.</li>
     <li>Taal: Nederlands (B2-niveau) en Engels.</li>
   </ul>
@@ -353,11 +354,11 @@
   Sessie van 2 uur (twee blokken van 50 minuten met pauze).</p>
   <p>Wekelijkse lessen zijn standaard. Tweewekelijkse lessen zijn beperkt beschikbaar in de oneven weken, op vrijdag en zaterdag.</p>
   <p>De eerste les is een kosteloze kennismakingsles. Tijdens deze les maken we kennis, bespreken we de leerdoelen en gaan we direct inhoudelijk aan de slag met de lesstof.</p>
-  <p>Gevestigd op een rustige locatie aan Dommelseweg 26, Kamer 7, 5554 NR Valkenswaard.</p>
-  <div class="grid">
+  <p>De lessen vinden plaats bij mij thuis in Valkenswaard, in een rustige omgeving waar we geconcentreerd kunnen werken.</p>
+<!--  <div class="grid">
     <img src="images/Kantoor 1.jpg" alt="Kantoor buiten" style="width:100%; border-radius:10px;" />
     <img src="images/Kantoor 2.jpg" alt="Kantoor binnen" style="width:100%; border-radius:10px;" />
-  </div>
+  </div> -->
 </section>
 
 <section>
@@ -455,7 +456,7 @@
   <img src="images/bedrijfslogo.png" alt="logo" class="footer-logo" />
   <strong>mijnwiskundeles</strong> • KvK 99006049
   </p>
-  <p>Dommelseweg 26, Kamer 7, 5554 NR Valkenswaard</p>
+  <p>Haageinderhof 38, 5552 HX, Valkenswaard</p>
   <p>E-mail: mijnwiskundeles@gmail.com • Tel: 06 34174213</p>
 </footer>
 
@@ -519,9 +520,9 @@ const tijdSelect = document.getElementById('tijdSelect');
 
 const tijdenWekelijks = {
   1: ['10:00','13:00','15:00','17:00','19:00'], // ma
-  2: ['10:00','13:00','15:00','17:00','19:00'], // di
-  3: ['09:30','15:00','17:00'],                 // wo
-  4: ['10:00','13:00','15:00'],                 // do
+  2: ['17:00','19:00'], 						// di
+  3: ['15:00','17:00'],                 		// wo
+  4: [],                 						// do
   5: ['10:00','13:00','15:00'],                 // vr
   6: ['10:00']                                  // za
 };
@@ -544,7 +545,7 @@ function updateTijden() {
     opt.selected = true;
     tijdSelect.appendChild(opt);
     return;
-  }  
+  }
   
   const day = date.getDay();
 
